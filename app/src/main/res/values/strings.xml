@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">College Mess Manager</string>
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to view today\'s mess menu</string>
+    <string name="name_hint">Enter Your Full Name</string>
+    <string name="email_hint">Enter Your Email Address</string>
+    <string name="password_hint">Enter Your Password</string>
+    <string name="remember_me">Remember Me on this device</string>
+    <string name="login_button">LOGIN TO MESS MANAGER</string>
+    
+    <string name="nav_home">Home</string>
+    <string name="nav_menu">Weekly Menu</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_feedback">Feedback &amp; Rating</string>
+    <string name="nav_about">About Mess</string>
+    <string name="nav_logout">Logout</string>
+    
+    <string name="drawer_quote">"Food brings people together ❤️"</string>
+    <string name="home_quote">"Eat well, stay healthy! 🍽️"</string>
+    
+    <string name="menu_tab_mon">MON</string>
+    <string name="menu_tab_tue">TUE</string>
+    <string name="menu_tab_wed">WED</string>
+    <string name="menu_tab_thu">THU</string>
+    <string name="menu_tab_fri">FRI</string>
+    <string name="menu_tab_sat">SAT</string>
+    <string name="menu_tab_sun">SUN</string>
+    
+    <string name="recommend_mess">Would you recommend our mess?</string>
+    <string name="drag_to_remove">Drag favourite food here to remove</string>
+    <string name="submit_feedback">SUBMIT FEEDBACK</string>
+</resources>

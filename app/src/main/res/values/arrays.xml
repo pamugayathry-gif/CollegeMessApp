@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="feedback_categories">
+        <item>Food Quality</item>
+        <item>Cleanliness</item>
+        <item>Quantity</item>
+        <item>Timing</item>
+        <item>Staff Behaviour</item>
+        <item>Other</item>
+    </string-array>
+</resources>

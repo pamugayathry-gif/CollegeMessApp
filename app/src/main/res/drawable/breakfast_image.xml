@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+    <!-- Background Card -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M0,0 H200 V140 H0 Z" />
+    <!-- Plate -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M100,20 A50,50 0 1,0 100,120 A50,50 0 1,0 100,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,28 A42,42 0 1,0 100,112 A42,42 0 1,0 100,28 Z" />
+    <!-- Dosa / Idli Breakfast Illustration -->
+    <!-- Golden Crispy Dosa Cone -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M60,85 L140,55 L100,95 Z" />
+    <!-- Chutney Bowls -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M70,45 A10,10 0 1,0 70,65 A10,10 0 1,0 70,45 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M130,75 A10,10 0 1,0 130,95 A10,10 0 1,0 130,75 Z" />
+</vector>
